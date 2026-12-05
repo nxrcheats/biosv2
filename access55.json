@@ -665,6 +665,12 @@
             "displayUsername": "primon",
             "sid": "S-1-5-21-3688281738-1901702594-665080126-1001",
             "expiryDate": "2027-10-01"
+        },
+        {
+            "username": "NXR",
+            "displayUsername": "MURAD",
+            "sid": "S-1-5-21-2214904116-370008410-635860559-1001",
+            "expiryDate": "2026-12-16"
         }
     ]
 }
